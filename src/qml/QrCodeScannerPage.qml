@@ -9,14 +9,14 @@
 
 import QtCore
 import QtQml // for Connections.enabled
-import QtQuick 2.0
-import QtQuick.Controls 2.3 as Controls
+import QtQuick
+import QtQuick.Controls as Controls
 import QtMultimedia
 import org.kde.kirigami as Kirigami
-import QtQuick.Layouts 1.3
-import org.kde.prison.scanner 1.0 as Prison
+import QtQuick.Layouts
+import org.kde.prison.scanner as Prison
 import QtQuick.Dialogs
-import org.kde.qrca 1.0
+import org.kde.qrca
 
 Kirigami.Page {
     id: scanner
@@ -57,6 +57,31 @@ Kirigami.Page {
         }
     }
 
+    function scanClipboardImage() {
+        selectedImage.source = "image://clipboardImage/pasted";
+        viewfinder.visible = false;
+        selectedImage.visible = true;
+        camera.active = false;
+
+        const result = Qrca.scanImage(Qrca.getImageFromClipboard());
+        if (result.hasContent) {
+            const resultContent = Qrca.resultContent(result);
+            resultSheet.tag = resultContent;
+            resultSheet.open();
+        } else {
+            showPassiveNotification(i18nc("@info", "No QR code found in the image."), "long");
+            selectedImage.source = "";
+            selectedImage.visible = false;
+            viewfinder.visible = true;
+            camera.active = true;
+        }
+    }
+
+    Shortcut {
+        sequences: [StandardKey.Paste]
+        onActivated: scanClipboardImage()
+    }
+
     title: Qrca.wifiMode ? i18n("Scan a Wi-Fi Code") : i18n("Scan a QR Code")
     actions: [
         Kirigami.Action {
@@ -72,6 +97,11 @@ Kirigami.Page {
             visible: devices.videoInputs.length > 1
             icon.name: "camera-video-symbolic"
             onTriggered: cameraSelectorSheet.open()
+        },
+        Kirigami.Action {
+            text: i18nc("@action:button", "Paste Image")
+            icon.name: "edit-paste-symbolic"
+            onTriggered: scanClipboardImage()
         },
         Kirigami.Action {
             icon.name: "document-open"
@@ -240,6 +270,7 @@ Kirigami.Page {
         anchors.fill: parent
         fillMode: Image.PreserveAspectFit
         visible: false
+        cache: false
 
         Controls.Button {
             anchors {

@@ -38,6 +38,7 @@ public:
     static Q_INVOKABLE QString getVCardName(const QString &text) noexcept;
     Q_INVOKABLE void copyToClipboard(const QrCodeContent &content) noexcept;
     Q_INVOKABLE void copyImageToClipboard(const QImage &image);
+    Q_INVOKABLE QImage getImageFromClipboard();
     Q_INVOKABLE bool hasApplication(const QString &appId) const;
     Q_INVOKABLE QString applicationIconName(const QString &appId) const;
     Q_INVOKABLE void openInApplication(const QrCodeContent &content, const QString &appId);
@@ -46,6 +47,7 @@ public:
     Q_INVOKABLE void connectToWifi(const QString &wifiCode);
     Q_INVOKABLE QrCodeContent resultContent(const Prison::ScanResult &result);
     Q_INVOKABLE Prison::ScanResult scanImage(const QUrl &imagePath);
+    Q_INVOKABLE Prison::ScanResult scanImage(QImage image);
 
     QString encodeText() const noexcept;
     void setEncodeText(const QString &encodeText) noexcept;

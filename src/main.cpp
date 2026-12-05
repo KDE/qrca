@@ -38,6 +38,7 @@
 #include "clipboard.h"
 #include "historymodel.h"
 #include "notificationmanager.h"
+#include "imageprovider.h"
 
 static void processCommandLine(const QCommandLineParser &parser, Qrca &qrca)
 {
@@ -143,6 +144,7 @@ Q_DECL_EXPORT int main(int argc, char *argv[])
     KLocalization::setupLocalizedContext(&engine);
 
     engine.loadFromModule("org.kde.qrca", "Main");
+    engine.addImageProvider(QLatin1String("clipboardImage"), new ClipboardImage);
 
     QQuickWindow *mainWindow = qobject_cast<QQuickWindow *>(engine.rootObjects().value(0));
     if (!mainWindow) {

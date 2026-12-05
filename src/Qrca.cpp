@@ -163,6 +163,12 @@ void Qrca::copyImageToClipboard(const QImage &image)
     clipboard->setImage(image);
 }
 
+QImage Qrca::getImageFromClipboard()
+{
+    QClipboard *clipboard = QGuiApplication::clipboard();
+    return clipboard->image();
+}
+
 bool Qrca::hasApplication(const QString &appId) const
 {
 #ifndef Q_OS_ANDROID
@@ -359,6 +365,15 @@ Prison::ScanResult Qrca::scanImage(const QUrl &imagePath)
     }
     auto result = Prison::ImageScanner::scan(image);
     return result;
+}
+
+Prison::ScanResult Qrca::scanImage(QImage image)
+{
+    if (image.isNull()) {
+        qWarning() << "Image is null";
+        return Prison::ScanResult();
+    }
+    return Prison::ImageScanner::scan(image);
 }
 
 #include "moc_Qrca.cpp"
