@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:07+0000\n"
+"POT-Creation-Date: 2026-12-05 01:09+0000\n"
 "PO-Revision-Date: 2019-11-21 14:07-0800\n"
 "Last-Translator: Japanese KDE translation team <kde-jp@kde.org>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -36,7 +36,7 @@ msgstr ""
 
 #: src/main.cpp:74
 #, kde-format
-msgid "Copyright 2016-2026 Qrca and Kaidan authors"
+msgid "© 2016–2026 Qrca and Kaidan authors"
 msgstr ""
 
 #: src/main.cpp:78
@@ -51,7 +51,7 @@ msgstr ""
 
 #: src/main.cpp:95
 #, kde-format
-msgid "Scan only for Wifi network QR-Codes"
+msgid "Scan only for Wi-Fi network QR codes"
 msgstr ""
 
 #: src/notificationmanager.cpp:19
@@ -165,6 +165,7 @@ msgstr ""
 
 #: src/qml/QrCodeScannerPage.qml:64
 #, kde-format
+msgctxt "@action:button Toggle flashlight"
 msgid "Light"
 msgstr ""
 
