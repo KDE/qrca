@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-14 00:52+0000\n"
-"PO-Revision-Date: 2026-09-02 15:54+0200\n"
+"PO-Revision-Date: 2026-12-04 16:45+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -66,25 +66,25 @@ msgstr "Url compartite per imagine es <a href='%1'>%1</a>"
 #, kde-format
 msgctxt "@title:window"
 msgid "History"
-msgstr ""
+msgstr "Historia o Chronologia"
 
 #: src/qml/HistoryPage.qml:23
 #, kde-format
 msgctxt "@action:intoolbar Clear history"
 msgid "Clear"
-msgstr ""
+msgstr "Netta"
 
 #: src/qml/HistoryPage.qml:97
 #, kde-format
 msgctxt "@action:button Remove history entry"
 msgid "Remove"
-msgstr ""
+msgstr "Remove"
 
 #: src/qml/HistoryPage.qml:117
 #, kde-format
 msgctxt "placeholder"
 msgid "History empty"
-msgstr ""
+msgstr "Chronologia vacue"
 
 #: src/qml/Main.qml:17
 #, kde-format
@@ -174,7 +174,7 @@ msgstr "Aperi imagine"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "View History"
-msgstr ""
+msgstr "Vide historia (chronologia)"
 
 #: src/qml/QrCodeScannerPage.qml:210
 #, kde-format
@@ -194,71 +194,61 @@ msgid "No QR code found in the image."
 msgstr "Nulle codice QR trovate in le imagine."
 
 #: src/qml/ResultSheet.qml:31
-#, fuzzy, kde-format
-#| msgid "Text found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Text found"
 msgstr "Texto trovate"
 
 #: src/qml/ResultSheet.qml:33
-#, fuzzy, kde-format
-#| msgid "URL found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "URL found"
 msgstr "URL trovate"
 
 #: src/qml/ResultSheet.qml:35
-#, fuzzy, kde-format
-#| msgid "Contact found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Contact found"
 msgstr "Contacto trovate"
 
 #: src/qml/ResultSheet.qml:37
-#, fuzzy, kde-format
-#| msgid "OTP URI found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "OTP URI found"
 msgstr "OTP URI trovate"
 
 #: src/qml/ResultSheet.qml:39
-#, fuzzy, kde-format
-#| msgid "Binary data found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Binary data found"
 msgstr "Datos binari trovate"
 
 #: src/qml/ResultSheet.qml:41
-#, fuzzy, kde-format
-#| msgid "Health certificate found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Health certificate found"
 msgstr "Certificatos de Sanitate trovate"
 
 #: src/qml/ResultSheet.qml:43
-#, fuzzy, kde-format
-#| msgid "Transport ticket found"
+#, kde-format
 msgctxt "Barcode scanned, train/flight ticket found"
 msgid "Transport ticket found"
 msgstr "Billet de transporto trovate"
 
 #: src/qml/ResultSheet.qml:45
-#, fuzzy, kde-format
-#| msgid "ISBN found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "ISBN found"
 msgstr "ISBN trovate"
 
 #: src/qml/ResultSheet.qml:47
-#, fuzzy, kde-format
-#| msgid "International Article Number found"
+#, kde-format
 msgctxt "Barcode scanned, EAN found"
 msgid "International Article Number found"
 msgstr "International Article Number(Numero de Articulo International) trovate"
 
 #: src/qml/ResultSheet.qml:49
-#, fuzzy, kde-format
-#| msgid "Wi-Fi settings found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Wi-Fi settings found"
 msgstr "Preferentias de Wi-Fi trovate"
@@ -270,57 +260,49 @@ msgid "Connecting…"
 msgstr "Il es connectente…"
 
 #: src/qml/ResultSheet.qml:144
-#, fuzzy, kde-format
-#| msgid "Open"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open"
 msgstr "Aperi"
 
 #: src/qml/ResultSheet.qml:146
-#, fuzzy, kde-format
-#| msgid "Save Contact"
+#, kde-format
 msgctxt "@action:button"
 msgid "Save Contact"
 msgstr "Salveguarda contacto"
 
 #: src/qml/ResultSheet.qml:148
-#, fuzzy, kde-format
-#| msgid "Open OTP client"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open OTP client"
 msgstr "Aperi cliente OTP"
 
 #: src/qml/ResultSheet.qml:150
-#, fuzzy, kde-format
-#| msgid "Open Food Facts"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open Food Facts"
 msgstr "Open Food Facts (Factos de Alimento Aperite)"
 
 #: src/qml/ResultSheet.qml:152
-#, fuzzy, kde-format
-#| msgid "Wikipedia Book Sources"
+#, kde-format
 msgctxt "@action:button"
 msgid "Wikipedia Book Sources"
 msgstr "Fontes de libro de Wikipedia"
 
 #: src/qml/ResultSheet.qml:154
-#, fuzzy, kde-format
-#| msgid "Open KDE Itinerary"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open KDE Itinerary"
 msgstr "Aperi KDE Itinerary"
 
 #: src/qml/ResultSheet.qml:156
-#, fuzzy, kde-format
-#| msgid "Open in Vakzination"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open in Vakzination"
 msgstr "Aperi in Vakzination"
 
 #: src/qml/ResultSheet.qml:158
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Connecte"
@@ -354,8 +336,7 @@ msgid "Failed to find wifi device"
 msgstr "Falleva a trovar dispositivo wifi"
 
 #: src/QrCodeContent.cpp:203
-#, fuzzy, kde-format
-#| msgid "<binary data>"
+#, kde-format
 msgctxt "Barcode content when it's not representable as plain text"
 msgid "<binary data>"
 msgstr "<binary data>"
