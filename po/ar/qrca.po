@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:09+0000\n"
+"POT-Creation-Date: 2026-12-06 01:13+0000\n"
 "PO-Revision-Date: 2026-11-11 20:55+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -28,33 +28,33 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "zayed.alsaidi@gmail.com"
 
-#: src/main.cpp:70
+#: src/main.cpp:71
 #, kde-format
 msgid "Qrca"
 msgstr "كركا"
 
-#: src/main.cpp:72
+#: src/main.cpp:73
 #, kde-format
 msgid "A simple QR scanner"
 msgstr "ماسح رموز الاستجابة السريعة"
 
-#: src/main.cpp:74
+#: src/main.cpp:75
 #, fuzzy, kde-format
 #| msgid "Copyright 2016-2026 Qrca and Kaidan authors"
 msgid "© 2016–2026 Qrca and Kaidan authors"
 msgstr "جميع الحقوق محفوظة 2016-2026 لمؤلفي Qrca و Kaidan"
 
-#: src/main.cpp:78
+#: src/main.cpp:79
 #, kde-format
 msgid "Jonah Brüchert"
 msgstr "جوناه بروكيرت"
 
-#: src/main.cpp:79
+#: src/main.cpp:80
 #, kde-format
 msgid "Simon Schmeißer"
 msgstr "سيمون شمايزر"
 
-#: src/main.cpp:95
+#: src/main.cpp:96
 #, fuzzy, kde-format
 #| msgid "Scan only for Wifi network QR-Codes"
 msgid "Scan only for Wi-Fi network QR codes"
@@ -159,52 +159,66 @@ msgctxt "@info:placeholder"
 msgid "Enter text…"
 msgstr "أَدْخِل نصًا…"
 
-#: src/qml/QrCodeScannerPage.qml:60
+#: src/qml/QrCodeScannerPage.qml:72
+#, fuzzy, kde-format
+#| msgid "No QR code found in the image."
+msgctxt "@info"
+msgid "No QR code found in the image."
+msgstr "لا يعثر على رمز استجابة سريع في الصوة."
+
+#: src/qml/QrCodeScannerPage.qml:85
 #, kde-format
 msgid "Scan a Wi-Fi Code"
 msgstr "امسح رمز الاستجابة السريع للواي فاي"
 
-#: src/qml/QrCodeScannerPage.qml:60
+#: src/qml/QrCodeScannerPage.qml:85
 #, kde-format
 msgid "Scan a QR Code"
 msgstr "امسح رمز الاستجابة السريعة"
 
-#: src/qml/QrCodeScannerPage.qml:64
+#: src/qml/QrCodeScannerPage.qml:89
 #, fuzzy, kde-format
 #| msgid "Light"
 msgctxt "@action:button Toggle flashlight"
 msgid "Light"
 msgstr "خفيف"
 
-#: src/qml/QrCodeScannerPage.qml:71 src/qml/QrCodeScannerPage.qml:120
+#: src/qml/QrCodeScannerPage.qml:96 src/qml/QrCodeScannerPage.qml:150
 #, kde-format
 msgid "Select Camera"
 msgstr "اختر كاميرا"
 
-#: src/qml/QrCodeScannerPage.qml:78
+#: src/qml/QrCodeScannerPage.qml:102
+#, fuzzy, kde-format
+#| msgid "Open Image"
+msgctxt "@action:button"
+msgid "Paste Image"
+msgstr "افتح صورة"
+
+#: src/qml/QrCodeScannerPage.qml:108
 #, kde-format
 msgid "Open Image"
 msgstr "افتح صورة"
 
-#: src/qml/QrCodeScannerPage.qml:86
+#: src/qml/QrCodeScannerPage.qml:116
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "View History"
 msgstr "عرض التاريخ"
 
-#: src/qml/QrCodeScannerPage.qml:210
+#: src/qml/QrCodeScannerPage.qml:240
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose an Image File"
 msgstr "اختر ملف صورة"
 
-#: src/qml/QrCodeScannerPage.qml:211
+#: src/qml/QrCodeScannerPage.qml:241
 #, kde-format
 msgctxt "Name filter for Image files"
 msgid "Image files (*.jpeg *.jpg *.jxl *.png)"
 msgstr "ملفات الصور (*.jpeg *.jpg *.jxl *.png)"
 
-#: src/qml/QrCodeScannerPage.qml:226
+#: src/qml/QrCodeScannerPage.qml:256
 #, kde-format
 msgid "No QR code found in the image."
 msgstr "لا يعثر على رمز استجابة سريع في الصوة."
@@ -269,67 +283,74 @@ msgctxt "Barcode scanned"
 msgid "Wi-Fi settings found"
 msgstr "عثر على إعدادات شبكة لا سلكية"
 
-#: src/qml/ResultSheet.qml:136
+#: src/qml/ResultSheet.qml:76
+#, fuzzy, kde-format
+#| msgctxt "Barcode content when it's not representable as plain text"
+#| msgid "<binary data>"
+msgid "<binary data>"
+msgstr "<بيانات ثنائية>"
+
+#: src/qml/ResultSheet.qml:145
 #, kde-format
 msgctxt "Connecting to Wi-Fi"
 msgid "Connecting…"
 msgstr "يتّصل…"
 
-#: src/qml/ResultSheet.qml:144
+#: src/qml/ResultSheet.qml:153
 #, kde-format
 msgctxt "@action:button"
 msgid "Open"
 msgstr "افتح"
 
-#: src/qml/ResultSheet.qml:146
+#: src/qml/ResultSheet.qml:155
 #, kde-format
 msgctxt "@action:button"
 msgid "Save Contact"
 msgstr "احفظ المتراسل"
 
-#: src/qml/ResultSheet.qml:148
+#: src/qml/ResultSheet.qml:157
 #, kde-format
 msgctxt "@action:button"
 msgid "Open OTP client"
 msgstr "افتح عميل كلمة سر لمرة واحدة"
 
-#: src/qml/ResultSheet.qml:150
+#: src/qml/ResultSheet.qml:159
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Food Facts"
 msgstr "افتح حقائق الأغذية"
 
-#: src/qml/ResultSheet.qml:152
+#: src/qml/ResultSheet.qml:161
 #, kde-format
 msgctxt "@action:button"
 msgid "Wikipedia Book Sources"
 msgstr "مصادر كتب ويكيبيديا"
 
-#: src/qml/ResultSheet.qml:154
+#: src/qml/ResultSheet.qml:163
 #, kde-format
 msgctxt "@action:button"
 msgid "Open KDE Itinerary"
 msgstr "افتح مسار رحلة كيدي"
 
-#: src/qml/ResultSheet.qml:156
+#: src/qml/ResultSheet.qml:165
 #, kde-format
 msgctxt "@action:button"
 msgid "Open in Vakzination"
 msgstr "افتح في برنامج التحصين"
 
-#: src/qml/ResultSheet.qml:158
+#: src/qml/ResultSheet.qml:167
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "اتّصل"
 
-#: src/qml/ResultSheet.qml:227
+#: src/qml/ResultSheet.qml:236
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy"
 msgstr "انسخ"
 
-#: src/qml/ResultSheet.qml:236
+#: src/qml/ResultSheet.qml:245
 #, kde-format
 msgctxt "@action:button"
 msgid "Share…"
@@ -351,7 +372,7 @@ msgstr "مُسحت بواسطة برنامج كركا"
 msgid "QR code for %1"
 msgstr "شفرة رمز الاستجابة لـ%1"
 
-#: src/Qrca.cpp:274
+#: src/Qrca.cpp:280
 #, kde-format
 msgid "Failed to find wifi device"
 msgstr "فشل في العثور على جهاز لا سلكي"

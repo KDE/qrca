@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:09+0000\n"
+"POT-Creation-Date: 2026-12-06 01:13+0000\n"
 "PO-Revision-Date: 2025-02-08 17:34+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: Polish <kde-i18n-doc@kde.org>\n"
@@ -28,33 +28,33 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "mstanclik@yahoo.com, lukasz.wojnilowicz@gmail.com"
 
-#: src/main.cpp:70
+#: src/main.cpp:71
 #, kde-format
 msgid "Qrca"
 msgstr "Qrca"
 
-#: src/main.cpp:72
+#: src/main.cpp:73
 #, kde-format
 msgid "A simple QR scanner"
 msgstr "Prosty skaner QR"
 
-#: src/main.cpp:74
+#: src/main.cpp:75
 #, fuzzy, kde-format
 #| msgid "Copyright 2016-2019 Qrca and Kaidan authors"
 msgid "© 2016–2026 Qrca and Kaidan authors"
 msgstr "Copyright 2016-2019 Qrca i autorzy Kaidan"
 
-#: src/main.cpp:78
+#: src/main.cpp:79
 #, kde-format
 msgid "Jonah Brüchert"
 msgstr "Jonah Brüchert"
 
-#: src/main.cpp:79
+#: src/main.cpp:80
 #, kde-format
 msgid "Simon Schmeißer"
 msgstr "Simon Schmeißer"
 
-#: src/main.cpp:95
+#: src/main.cpp:96
 #, fuzzy, kde-format
 #| msgid "Scan only for Wifi network QR-Codes"
 msgid "Scan only for Wi-Fi network QR codes"
@@ -163,42 +163,56 @@ msgctxt "@info:placeholder"
 msgid "Enter text…"
 msgstr ""
 
-#: src/qml/QrCodeScannerPage.qml:60
+#: src/qml/QrCodeScannerPage.qml:72
+#, fuzzy, kde-format
+#| msgid "No QR code found in the image"
+msgctxt "@info"
+msgid "No QR code found in the image."
+msgstr "Nie znaleziono żadnego kodu QR na obrazie"
+
+#: src/qml/QrCodeScannerPage.qml:85
 #, fuzzy, kde-format
 #| msgid "Scan for Wifi code"
 msgid "Scan a Wi-Fi Code"
 msgstr "Skanuj kod Wifi"
 
-#: src/qml/QrCodeScannerPage.qml:60
+#: src/qml/QrCodeScannerPage.qml:85
 #, fuzzy, kde-format
 #| msgid "Scan QR code"
 msgid "Scan a QR Code"
 msgstr "Zeskanuj kod QR"
 
-#: src/qml/QrCodeScannerPage.qml:64
+#: src/qml/QrCodeScannerPage.qml:89
 #, fuzzy, kde-format
 #| msgid "Light"
 msgctxt "@action:button Toggle flashlight"
 msgid "Light"
 msgstr "Światło"
 
-#: src/qml/QrCodeScannerPage.qml:71 src/qml/QrCodeScannerPage.qml:120
+#: src/qml/QrCodeScannerPage.qml:96 src/qml/QrCodeScannerPage.qml:150
 #, kde-format
 msgid "Select Camera"
 msgstr "Wybierz aparat"
 
-#: src/qml/QrCodeScannerPage.qml:78
+#: src/qml/QrCodeScannerPage.qml:102
+#, fuzzy, kde-format
+#| msgid "Open Image"
+msgctxt "@action:button"
+msgid "Paste Image"
+msgstr "Otwórz obraz"
+
+#: src/qml/QrCodeScannerPage.qml:108
 #, kde-format
 msgid "Open Image"
 msgstr "Otwórz obraz"
 
-#: src/qml/QrCodeScannerPage.qml:86
+#: src/qml/QrCodeScannerPage.qml:116
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "View History"
 msgstr ""
 
-#: src/qml/QrCodeScannerPage.qml:210
+#: src/qml/QrCodeScannerPage.qml:240
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Choose an image file"
@@ -206,13 +220,13 @@ msgctxt "@title:window"
 msgid "Choose an Image File"
 msgstr "Wybierz plik z obrazem"
 
-#: src/qml/QrCodeScannerPage.qml:211
+#: src/qml/QrCodeScannerPage.qml:241
 #, kde-format
 msgctxt "Name filter for Image files"
 msgid "Image files (*.jpeg *.jpg *.jxl *.png)"
 msgstr "Pliki obrazów (*.jpeg *.jpg *.jxl *.png)"
 
-#: src/qml/QrCodeScannerPage.qml:226
+#: src/qml/QrCodeScannerPage.qml:256
 #, fuzzy, kde-format
 #| msgid "No QR code found in the image"
 msgid "No QR code found in the image."
@@ -288,7 +302,13 @@ msgctxt "Barcode scanned"
 msgid "Wi-Fi settings found"
 msgstr "Znaleziono ustawienia Wi-Fi"
 
-#: src/qml/ResultSheet.qml:136
+#: src/qml/ResultSheet.qml:76
+#, fuzzy, kde-format
+#| msgid "<binary data>"
+msgid "<binary data>"
+msgstr "<dane dwójkowe>"
+
+#: src/qml/ResultSheet.qml:145
 #, fuzzy, kde-format
 #| msgctxt "Connecting to Wifi"
 #| msgid "Connecting…"
@@ -296,70 +316,70 @@ msgctxt "Connecting to Wi-Fi"
 msgid "Connecting…"
 msgstr "Łączenie…"
 
-#: src/qml/ResultSheet.qml:144
+#: src/qml/ResultSheet.qml:153
 #, fuzzy, kde-format
 #| msgid "Open"
 msgctxt "@action:button"
 msgid "Open"
 msgstr "Otwórz"
 
-#: src/qml/ResultSheet.qml:146
+#: src/qml/ResultSheet.qml:155
 #, fuzzy, kde-format
 #| msgid "Save contact"
 msgctxt "@action:button"
 msgid "Save Contact"
 msgstr "Zapisz kontakt"
 
-#: src/qml/ResultSheet.qml:148
+#: src/qml/ResultSheet.qml:157
 #, fuzzy, kde-format
 #| msgid "Open OTP client"
 msgctxt "@action:button"
 msgid "Open OTP client"
 msgstr "Otwórz klienta OTP"
 
-#: src/qml/ResultSheet.qml:150
+#: src/qml/ResultSheet.qml:159
 #, fuzzy, kde-format
 #| msgid "Open Food Facts"
 msgctxt "@action:button"
 msgid "Open Food Facts"
 msgstr "Otwartoźródłowe fakty o jedzeniu"
 
-#: src/qml/ResultSheet.qml:152
+#: src/qml/ResultSheet.qml:161
 #, fuzzy, kde-format
 #| msgid "Wikipedia Book Sources"
 msgctxt "@action:button"
 msgid "Wikipedia Book Sources"
 msgstr "Źródła książek na Wikipedii"
 
-#: src/qml/ResultSheet.qml:154
+#: src/qml/ResultSheet.qml:163
 #, fuzzy, kde-format
 #| msgid "Open KDE Itinerary"
 msgctxt "@action:button"
 msgid "Open KDE Itinerary"
 msgstr "Otwórz KDE Itinerary"
 
-#: src/qml/ResultSheet.qml:156
+#: src/qml/ResultSheet.qml:165
 #, fuzzy, kde-format
 #| msgid "Open in Vakzination"
 msgctxt "@action:button"
 msgid "Open in Vakzination"
 msgstr "Otwórz w Vakzination"
 
-#: src/qml/ResultSheet.qml:158
+#: src/qml/ResultSheet.qml:167
 #, fuzzy, kde-format
 #| msgid "Connect"
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Połącz"
 
-#: src/qml/ResultSheet.qml:227
+#: src/qml/ResultSheet.qml:236
 #, fuzzy, kde-format
 #| msgid "Copy"
 msgctxt "@action:button"
 msgid "Copy"
 msgstr "Skopiuj"
 
-#: src/qml/ResultSheet.qml:236
+#: src/qml/ResultSheet.qml:245
 #, fuzzy, kde-format
 #| msgid "Share"
 msgctxt "@action:button"
@@ -383,7 +403,7 @@ msgstr ""
 msgid "QR code for %1"
 msgstr ""
 
-#: src/Qrca.cpp:274
+#: src/Qrca.cpp:280
 #, kde-format
 msgid "Failed to find wifi device"
 msgstr "Nie udało się znaleźć urządzenia Wifi"
