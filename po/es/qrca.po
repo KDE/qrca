@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-14 00:52+0000\n"
-"PO-Revision-Date: 2026-10-14 11:23+0100\n"
+"PO-Revision-Date: 2026-12-06 17:38+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -160,7 +160,7 @@ msgstr "Escanear un código QR"
 #: src/qml/QrCodeScannerPage.qml:64
 #, kde-format
 msgid "Light"
-msgstr "Luz"
+msgstr "Linterna"
 
 #: src/qml/QrCodeScannerPage.qml:71 src/qml/QrCodeScannerPage.qml:120
 #, kde-format

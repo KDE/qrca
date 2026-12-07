@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-14 00:52+0000\n"
-"PO-Revision-Date: 2026-10-15 00:11+0200\n"
+"PO-Revision-Date: 2026-12-07 00:43+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -37,7 +37,7 @@ msgstr "Qrca"
 #: src/main.cpp:72
 #, kde-format
 msgid "A simple QR scanner"
-msgstr "Jednoduchá čtečka QR"
+msgstr "Jednoduchá čtečka QR kódů"
 
 #: src/main.cpp:74
 #, kde-format
@@ -91,7 +91,7 @@ msgstr "Historie je prázdná"
 #: src/qml/Main.qml:17
 #, kde-format
 msgid "QR Code Scanner"
-msgstr "Čtečka kódů QR"
+msgstr "Čtečka QR kódů"
 
 #: src/qml/Main.qml:62
 #, kde-format
@@ -112,7 +112,7 @@ msgstr "O aplikaci"
 #, kde-format
 msgctxt "@title:window"
 msgid "Create a QR Code"
-msgstr "Vytvořit kód QR"
+msgstr "Vytvořit QR kód"
 
 #: src/qml/QrCodeEncoderPage.qml:23
 #, kde-format
@@ -155,7 +155,7 @@ msgstr "Skenovat kód Wi-Fi"
 #: src/qml/QrCodeScannerPage.qml:60
 #, kde-format
 msgid "Scan a QR Code"
-msgstr "Skenovat kód QR"
+msgstr "Skenovat QR kód"
 
 #: src/qml/QrCodeScannerPage.qml:64
 #, kde-format
@@ -193,7 +193,7 @@ msgstr "Soubory obrázků (*.jpeg *.jpg *.jxl *.png)"
 #: src/qml/QrCodeScannerPage.qml:226
 #, kde-format
 msgid "No QR code found in the image."
-msgstr "V souboru nebyl nalezen žádný kód QR"
+msgstr "V souboru nebyl nalezen žádný QR kód"
 
 #: src/qml/ResultSheet.qml:31
 #, kde-format
