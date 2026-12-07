@@ -34,6 +34,7 @@
   <summary>Scan and create QR codes</summary>
   <summary xml:lang="ca">Escaneja i crea codis QR</summary>
   <summary xml:lang="cs">Skenujte a vytvářejte QR kódy</summary>
+  <summary xml:lang="es">Escanear y crear códigos QR</summary>
   <summary xml:lang="ka">QR კოდის სკანირება და შექმნა</summary>
   <summary xml:lang="nl">QR-Codes scannen en aanmaken</summary>
   <summary xml:lang="pt-BR">Leia e crie códigos QR</summary>
@@ -53,6 +54,7 @@
     </p>
     <p xml:lang="ca">Escanegeu els codis QR amb la càmera del telèfon o portàtil, i creeu els vostres per a compartir dades amb facilitat entre diferents dispositius.</p>
     <p xml:lang="cs">Naskenujte QR kódy fotoaparátem na telefonech a noteboocích a vytvořte si vlastní pro snadné sdílení dat mezi zařízeními.</p>
+    <p xml:lang="es">Escanear códigos QR con la cámara de los teléfonos móviles y de los portátiles, y crear un código QR propio para compartir datos de forma sencilla entre dispositivos.</p>
     <p xml:lang="ka">დაასკანერეთ QR კოდები თქვენი ტელეფონის ან ლეპტოპის კამერით ან შექმენით თქვენი საკუთარი, მოწყობილობებს შორის ინფორმაციის ადვილად გადასატანად.</p>
     <p xml:lang="nl">QR-codes met uw camera op telefoons en laptops scannen en maak uw eigen codes voor gemakkelijk delen van gegevens tussen apparaten.</p>
     <p xml:lang="pt-BR">Leia códigos QR com sua câmera em celulares e laptops e crie seus próprios para compartilhar facilmente dados entre dispositivos.</p>
