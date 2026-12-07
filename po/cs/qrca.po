@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:13+0000\n"
-"PO-Revision-Date: 2026-12-05 11:00+0100\n"
+"PO-Revision-Date: 2026-12-07 00:43+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -37,7 +37,7 @@ msgstr "Qrca"
 #: src/main.cpp:73
 #, kde-format
 msgid "A simple QR scanner"
-msgstr "Jednoduchá čtečka QR"
+msgstr "Jednoduchá čtečka QR kódů"
 
 #: src/main.cpp:75
 #, kde-format
@@ -91,7 +91,7 @@ msgstr "Historie je prázdná"
 #: src/qml/Main.qml:17
 #, kde-format
 msgid "QR Code Scanner"
-msgstr "Čtečka kódů QR"
+msgstr "Čtečka QR kódů"
 
 #: src/qml/Main.qml:62
 #, kde-format
@@ -112,7 +112,7 @@ msgstr "O aplikaci"
 #, kde-format
 msgctxt "@title:window"
 msgid "Create a QR Code"
-msgstr "Vytvořit kód QR"
+msgstr "Vytvořit QR kód"
 
 #: src/qml/QrCodeEncoderPage.qml:23
 #, kde-format
@@ -159,11 +159,10 @@ msgid "Enter text…"
 msgstr "Zadejte text..."
 
 #: src/qml/QrCodeScannerPage.qml:72
-#, fuzzy, kde-format
-#| msgid "No QR code found in the image."
+#, kde-format
 msgctxt "@info"
 msgid "No QR code found in the image."
-msgstr "V souboru nebyl nalezen žádný kód QR"
+msgstr "V souboru nebyl nalezen žádný QR kód"
 
 #: src/qml/QrCodeScannerPage.qml:85
 #, kde-format
@@ -173,7 +172,7 @@ msgstr "Skenovat kód Wi-Fi"
 #: src/qml/QrCodeScannerPage.qml:85
 #, kde-format
 msgid "Scan a QR Code"
-msgstr "Skenovat kód QR"
+msgstr "Skenovat QR kód"
 
 #: src/qml/QrCodeScannerPage.qml:89
 #, kde-format
@@ -187,11 +186,10 @@ msgid "Select Camera"
 msgstr "Vyberte fotoaparát"
 
 #: src/qml/QrCodeScannerPage.qml:102
-#, fuzzy, kde-format
-#| msgid "Open Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Paste Image"
-msgstr "Otevřít obrázek"
+msgstr "Vložit obrázek"
 
 #: src/qml/QrCodeScannerPage.qml:108
 #, kde-format
@@ -219,7 +217,7 @@ msgstr "Soubory obrázků (*.jpeg *.jpg *.jxl *.png)"
 #: src/qml/QrCodeScannerPage.qml:256
 #, kde-format
 msgid "No QR code found in the image."
-msgstr "V souboru nebyl nalezen žádný kód QR"
+msgstr "V souboru nebyl nalezen žádný QR kód"
 
 #: src/qml/ResultSheet.qml:31
 #, kde-format
@@ -282,9 +280,7 @@ msgid "Wi-Fi settings found"
 msgstr "Nalezeno nastavení Wi-Fi"
 
 #: src/qml/ResultSheet.qml:76
-#, fuzzy, kde-format
-#| msgctxt "Barcode content when it's not representable as plain text"
-#| msgid "<binary data>"
+#, kde-format
 msgid "<binary data>"
 msgstr "<binární data>"
 
@@ -368,7 +364,7 @@ msgstr "Naskenováno pomocí Qrca"
 #: src/Qrca.cpp:125
 #, kde-format
 msgid "QR code for %1"
-msgstr "Kód QR pro %1"
+msgstr "QR kód pro %1"
 
 #: src/Qrca.cpp:280
 #, kde-format

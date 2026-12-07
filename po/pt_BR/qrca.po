@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:13+0000\n"
-"PO-Revision-Date: 2026-12-05 05:54-0300\n"
+"PO-Revision-Date: 2026-12-06 06:34-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -160,8 +160,7 @@ msgid "Enter text…"
 msgstr "Inserir texto…"
 
 #: src/qml/QrCodeScannerPage.qml:72
-#, fuzzy, kde-format
-#| msgid "No QR code found in the image."
+#, kde-format
 msgctxt "@info"
 msgid "No QR code found in the image."
 msgstr "Nenhum código QR encontrado na imagem."
@@ -188,8 +187,7 @@ msgid "Select Camera"
 msgstr "Selecionar câmera"
 
 #: src/qml/QrCodeScannerPage.qml:102
-#, fuzzy, kde-format
-#| msgid "Open Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Paste Image"
 msgstr "Abrir imagem"
@@ -283,9 +281,7 @@ msgid "Wi-Fi settings found"
 msgstr "Configurações Wi-Fi encontradas"
 
 #: src/qml/ResultSheet.qml:76
-#, fuzzy, kde-format
-#| msgctxt "Barcode content when it's not representable as plain text"
-#| msgid "<binary data>"
+#, kde-format
 msgid "<binary data>"
 msgstr "<dados binários>"
 

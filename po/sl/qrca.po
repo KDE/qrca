@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:13+0000\n"
-"PO-Revision-Date: 2026-12-05 09:36+0100\n"
+"PO-Revision-Date: 2026-12-06 07:36+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -158,11 +158,10 @@ msgid "Enter text…"
 msgstr "Vnesite besedilo…"
 
 #: src/qml/QrCodeScannerPage.qml:72
-#, fuzzy, kde-format
-#| msgid "No QR code found in the image."
+#, kde-format
 msgctxt "@info"
 msgid "No QR code found in the image."
-msgstr "Na sliki ni najdene kode QR."
+msgstr "Ni najdene kode QR na sliki."
 
 #: src/qml/QrCodeScannerPage.qml:85
 #, kde-format
@@ -186,11 +185,10 @@ msgid "Select Camera"
 msgstr "Izberi kamero"
 
 #: src/qml/QrCodeScannerPage.qml:102
-#, fuzzy, kde-format
-#| msgid "Open Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Paste Image"
-msgstr "Odpri sliko"
+msgstr "Prilepi sliko"
 
 #: src/qml/QrCodeScannerPage.qml:108
 #, kde-format
@@ -281,11 +279,9 @@ msgid "Wi-Fi settings found"
 msgstr "Najdene nastavitve za Wi-Fi"
 
 #: src/qml/ResultSheet.qml:76
-#, fuzzy, kde-format
-#| msgctxt "Barcode content when it's not representable as plain text"
-#| msgid "<binary data>"
+#, kde-format
 msgid "<binary data>"
-msgstr "<binarni podatki>"
+msgstr "<binary data>"
 
 #: src/qml/ResultSheet.qml:145
 #, kde-format
