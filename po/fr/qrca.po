@@ -291,8 +291,7 @@ msgid "Wi-Fi settings found"
 msgstr "Configuration pour le wifi trouvée"
 
 #: src/qml/ResultSheet.qml:76
-#, fuzzy, kde-format
-#| msgid "<binary data>"
+#, kde-format
 msgid "<binary data>"
 msgstr "<données binaires>"
 
