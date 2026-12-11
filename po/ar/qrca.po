@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:13+0000\n"
-"PO-Revision-Date: 2026-11-11 20:55+0400\n"
+"PO-Revision-Date: 2026-12-10 09:31+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -39,10 +39,9 @@ msgid "A simple QR scanner"
 msgstr "ماسح رموز الاستجابة السريعة"
 
 #: src/main.cpp:75
-#, fuzzy, kde-format
-#| msgid "Copyright 2016-2026 Qrca and Kaidan authors"
+#, kde-format
 msgid "© 2016–2026 Qrca and Kaidan authors"
-msgstr "جميع الحقوق محفوظة 2016-2026 لمؤلفي Qrca و Kaidan"
+msgstr "© 2016–2026 لمؤلفي Qrca و Kaidan"
 
 #: src/main.cpp:79
 #, kde-format
@@ -55,10 +54,9 @@ msgid "Simon Schmeißer"
 msgstr "سيمون شمايزر"
 
 #: src/main.cpp:96
-#, fuzzy, kde-format
-#| msgid "Scan only for Wifi network QR-Codes"
+#, kde-format
 msgid "Scan only for Wi-Fi network QR codes"
-msgstr "امحُ رمز الاستجابة السرية للشبكة لا سلكية فقط"
+msgstr "امسح رمز الاستجابة السرية للشبكة لا سلكية فقط"
 
 #: src/notificationmanager.cpp:19
 #, kde-format
@@ -160,8 +158,7 @@ msgid "Enter text…"
 msgstr "أَدْخِل نصًا…"
 
 #: src/qml/QrCodeScannerPage.qml:72
-#, fuzzy, kde-format
-#| msgid "No QR code found in the image."
+#, kde-format
 msgctxt "@info"
 msgid "No QR code found in the image."
 msgstr "لا يعثر على رمز استجابة سريع في الصوة."
@@ -177,11 +174,10 @@ msgid "Scan a QR Code"
 msgstr "امسح رمز الاستجابة السريعة"
 
 #: src/qml/QrCodeScannerPage.qml:89
-#, fuzzy, kde-format
-#| msgid "Light"
+#, kde-format
 msgctxt "@action:button Toggle flashlight"
 msgid "Light"
-msgstr "خفيف"
+msgstr "شغل الضوء"
 
 #: src/qml/QrCodeScannerPage.qml:96 src/qml/QrCodeScannerPage.qml:150
 #, kde-format
@@ -189,11 +185,10 @@ msgid "Select Camera"
 msgstr "اختر كاميرا"
 
 #: src/qml/QrCodeScannerPage.qml:102
-#, fuzzy, kde-format
-#| msgid "Open Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Paste Image"
-msgstr "افتح صورة"
+msgstr "ألصِق صورة"
 
 #: src/qml/QrCodeScannerPage.qml:108
 #, kde-format
@@ -284,9 +279,7 @@ msgid "Wi-Fi settings found"
 msgstr "عثر على إعدادات شبكة لا سلكية"
 
 #: src/qml/ResultSheet.qml:76
-#, fuzzy, kde-format
-#| msgctxt "Barcode content when it's not representable as plain text"
-#| msgid "<binary data>"
+#, kde-format
 msgid "<binary data>"
 msgstr "<بيانات ثنائية>"
 
