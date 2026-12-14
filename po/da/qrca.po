@@ -1,0 +1,402 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the qrca package.
+# Oscar Hauge Nielsen <ohauge@protonmail.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: qrca\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-06 01:13+0000\n"
+"PO-Revision-Date: 2026-12-13 20:58+0100\n"
+"Last-Translator: Oscar Hauge Nielsen <ohauge@protonmail.com>\n"
+"Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Oscar Hauge Nielsen"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "ohauge@protonmail.com"
+
+#: src/main.cpp:71
+#, kde-format
+msgid "Qrca"
+msgstr "Qrca"
+
+#: src/main.cpp:73
+#, kde-format
+msgid "A simple QR scanner"
+msgstr "En simpel QR-kode scanner"
+
+#: src/main.cpp:75
+#, fuzzy, kde-format
+#| msgid "Copyright 2016-2026 Qrca and Kaidan authors"
+msgid "© 2016–2026 Qrca and Kaidan authors"
+msgstr "Copyright 2016-2026: forfatterne af Qrca og Kaidan"
+
+#: src/main.cpp:79
+#, kde-format
+msgid "Jonah Brüchert"
+msgstr "Jonah Brüchert"
+
+#: src/main.cpp:80
+#, kde-format
+msgid "Simon Schmeißer"
+msgstr "Simon Schmeißer"
+
+#: src/main.cpp:96
+#, fuzzy, kde-format
+#| msgid "Scan only for Wifi network QR-Codes"
+msgid "Scan only for Wi-Fi network QR codes"
+msgstr "Scan kun efter QR-koder til Wi-Fi"
+
+#: src/notificationmanager.cpp:19
+#, kde-format
+msgid "Shared url for image is <a href='%1'>%1</a>"
+msgstr "Delt url til billede er <a href='%1'>%1</a>"
+
+#: src/qml/HistoryPage.qml:19
+#, kde-format
+msgctxt "@title:window"
+msgid "History"
+msgstr ""
+
+#: src/qml/HistoryPage.qml:23
+#, kde-format
+msgctxt "@action:intoolbar Clear history"
+msgid "Clear"
+msgstr ""
+
+#: src/qml/HistoryPage.qml:97
+#, kde-format
+msgctxt "@action:button Remove history entry"
+msgid "Remove"
+msgstr ""
+
+#: src/qml/HistoryPage.qml:117
+#, kde-format
+msgctxt "placeholder"
+msgid "History empty"
+msgstr ""
+
+#: src/qml/Main.qml:17
+#, kde-format
+msgid "QR Code Scanner"
+msgstr "QR-kode scanner"
+
+#: src/qml/Main.qml:62
+#, kde-format
+msgid "Scan"
+msgstr "Scan"
+
+#: src/qml/Main.qml:69
+#, kde-format
+msgid "Create"
+msgstr "Opret"
+
+#: src/qml/Main.qml:75
+#, kde-format
+msgid "About"
+msgstr "Om"
+
+#: src/qml/QrCodeEncoderPage.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Create a QR Code"
+msgstr "Opret en QR-kode"
+
+#: src/qml/QrCodeEncoderPage.qml:23
+#, kde-format
+msgid "Image files (*.png *.jpg)"
+msgstr "Billede filer (*.png *.jpg)"
+
+#: src/qml/QrCodeEncoderPage.qml:23
+#, kde-format
+msgid "All files (*)"
+msgstr "Alle filer (*)"
+
+#: src/qml/QrCodeEncoderPage.qml:29
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Save"
+msgstr "Gem"
+
+#: src/qml/QrCodeEncoderPage.qml:37
+#, kde-format
+msgid "QR code saved to %1"
+msgstr ""
+
+#: src/qml/QrCodeEncoderPage.qml:37 src/qml/QrCodeEncoderPage.qml:51
+#, kde-format
+msgid "QR code could not be saved."
+msgstr "QR-koden kunne ikke gemmes."
+
+#: src/qml/QrCodeEncoderPage.qml:42
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Save As…"
+msgstr ""
+
+#: src/qml/QrCodeEncoderPage.qml:63
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Copy"
+msgstr "Kopiér"
+
+#: src/qml/QrCodeEncoderPage.qml:89
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter text…"
+msgstr "Indsæt tekst..."
+
+#: src/qml/QrCodeScannerPage.qml:72
+#, fuzzy, kde-format
+#| msgid "No QR code found in the image."
+msgctxt "@info"
+msgid "No QR code found in the image."
+msgstr "Ingen QR-kode fundet i dette billede."
+
+#: src/qml/QrCodeScannerPage.qml:85
+#, kde-format
+msgid "Scan a Wi-Fi Code"
+msgstr "Scan en WI-FI-kode"
+
+#: src/qml/QrCodeScannerPage.qml:85
+#, kde-format
+msgid "Scan a QR Code"
+msgstr "Scan en QR-kode"
+
+#: src/qml/QrCodeScannerPage.qml:89
+#, fuzzy, kde-format
+#| msgid "Light"
+msgctxt "@action:button Toggle flashlight"
+msgid "Light"
+msgstr "Lys"
+
+#: src/qml/QrCodeScannerPage.qml:96 src/qml/QrCodeScannerPage.qml:150
+#, kde-format
+msgid "Select Camera"
+msgstr "Vælg kamera"
+
+#: src/qml/QrCodeScannerPage.qml:102
+#, fuzzy, kde-format
+#| msgid "Open Image"
+msgctxt "@action:button"
+msgid "Paste Image"
+msgstr "Åbn billede"
+
+#: src/qml/QrCodeScannerPage.qml:108
+#, kde-format
+msgid "Open Image"
+msgstr "Åbn billede"
+
+#: src/qml/QrCodeScannerPage.qml:116
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "View History"
+msgstr ""
+
+#: src/qml/QrCodeScannerPage.qml:240
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose an Image File"
+msgstr "Vælg en billedfil"
+
+#: src/qml/QrCodeScannerPage.qml:241
+#, kde-format
+msgctxt "Name filter for Image files"
+msgid "Image files (*.jpeg *.jpg *.jxl *.png)"
+msgstr "Billede filer(*.jpeg *.jpg *.jxl *.png)"
+
+#: src/qml/QrCodeScannerPage.qml:256
+#, kde-format
+msgid "No QR code found in the image."
+msgstr "Ingen QR-kode fundet i dette billede."
+
+#: src/qml/ResultSheet.qml:31
+#, fuzzy, kde-format
+#| msgid "Text found"
+msgctxt "Barcode scanned"
+msgid "Text found"
+msgstr "Tekst fundet"
+
+#: src/qml/ResultSheet.qml:33
+#, fuzzy, kde-format
+#| msgid "URL found"
+msgctxt "Barcode scanned"
+msgid "URL found"
+msgstr "URL fundet"
+
+#: src/qml/ResultSheet.qml:35
+#, fuzzy, kde-format
+#| msgid "Contact found"
+msgctxt "Barcode scanned"
+msgid "Contact found"
+msgstr "Kontakt fundet"
+
+#: src/qml/ResultSheet.qml:37
+#, fuzzy, kde-format
+#| msgid "OTP URI found"
+msgctxt "Barcode scanned"
+msgid "OTP URI found"
+msgstr "OTP URI fundet"
+
+#: src/qml/ResultSheet.qml:39
+#, fuzzy, kde-format
+#| msgid "Binary data found"
+msgctxt "Barcode scanned"
+msgid "Binary data found"
+msgstr "Binære data fundet"
+
+#: src/qml/ResultSheet.qml:41
+#, fuzzy, kde-format
+#| msgid "Health certificate found"
+msgctxt "Barcode scanned"
+msgid "Health certificate found"
+msgstr "Sundhedsattest fundet"
+
+#: src/qml/ResultSheet.qml:43
+#, fuzzy, kde-format
+#| msgid "Transport ticket found"
+msgctxt "Barcode scanned, train/flight ticket found"
+msgid "Transport ticket found"
+msgstr "Transportbillet fundet"
+
+#: src/qml/ResultSheet.qml:45
+#, fuzzy, kde-format
+#| msgid "ISBN found"
+msgctxt "Barcode scanned"
+msgid "ISBN found"
+msgstr "ISBN fundet"
+
+#: src/qml/ResultSheet.qml:47
+#, fuzzy, kde-format
+#| msgid "International Article Number found"
+msgctxt "Barcode scanned, EAN found"
+msgid "International Article Number found"
+msgstr "Internationalt artikelnummer fundet"
+
+#: src/qml/ResultSheet.qml:49
+#, fuzzy, kde-format
+#| msgid "Wi-Fi settings found"
+msgctxt "Barcode scanned"
+msgid "Wi-Fi settings found"
+msgstr "WI-FI indstillinger fundet"
+
+#: src/qml/ResultSheet.qml:76
+#, kde-format
+msgid "<binary data>"
+msgstr "<binary data>"
+
+#: src/qml/ResultSheet.qml:145
+#, kde-format
+msgctxt "Connecting to Wi-Fi"
+msgid "Connecting…"
+msgstr "Tilslutter..."
+
+#: src/qml/ResultSheet.qml:153
+#, fuzzy, kde-format
+#| msgid "Open"
+msgctxt "@action:button"
+msgid "Open"
+msgstr "Åbn"
+
+#: src/qml/ResultSheet.qml:155
+#, fuzzy, kde-format
+#| msgid "Save Contact"
+msgctxt "@action:button"
+msgid "Save Contact"
+msgstr "Gem kontakt"
+
+#: src/qml/ResultSheet.qml:157
+#, fuzzy, kde-format
+#| msgid "Open OTP client"
+msgctxt "@action:button"
+msgid "Open OTP client"
+msgstr "Åbn OTP-klient"
+
+#: src/qml/ResultSheet.qml:159
+#, fuzzy, kde-format
+#| msgid "Open Food Facts"
+msgctxt "@action:button"
+msgid "Open Food Facts"
+msgstr "Åbn madfakta"
+
+#: src/qml/ResultSheet.qml:161
+#, fuzzy, kde-format
+#| msgid "Wikipedia Book Sources"
+msgctxt "@action:button"
+msgid "Wikipedia Book Sources"
+msgstr "Wikipedia bogkilder"
+
+#: src/qml/ResultSheet.qml:163
+#, fuzzy, kde-format
+#| msgid "Open KDE Itinerary"
+msgctxt "@action:button"
+msgid "Open KDE Itinerary"
+msgstr "Åbn KDE Itinerary"
+
+#: src/qml/ResultSheet.qml:165
+#, fuzzy, kde-format
+#| msgid "Open in Vakzination"
+msgctxt "@action:button"
+msgid "Open in Vakzination"
+msgstr "Åbn i Vakzination"
+
+#: src/qml/ResultSheet.qml:167
+#, fuzzy, kde-format
+#| msgid "Connect"
+msgctxt "@action:button"
+msgid "Connect"
+msgstr "Tilslut"
+
+#: src/qml/ResultSheet.qml:236
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy"
+msgstr "Kopiér"
+
+#: src/qml/ResultSheet.qml:245
+#, kde-format
+msgctxt "@action:button"
+msgid "Share…"
+msgstr "Del..."
+
+#: src/qml/ShareSheet.qml:12
+#, kde-format
+msgctxt "@title:window"
+msgid "Share"
+msgstr "Del"
+
+#: src/qml/ShareSheet.qml:25
+#, kde-format
+msgid "Scanned using Qrca"
+msgstr "Scannet med Qrca"
+
+#: src/Qrca.cpp:125
+#, kde-format
+msgid "QR code for %1"
+msgstr ""
+
+#: src/Qrca.cpp:280
+#, kde-format
+msgid "Failed to find wifi device"
+msgstr "Kunne ikke finde WI-FI-enhed"
+
+#: src/QrCodeContent.cpp:203
+#, fuzzy, kde-format
+#| msgid "<binary data>"
+msgctxt "Barcode content when it's not representable as plain text"
+msgid "<binary data>"
+msgstr "<binary data>"
