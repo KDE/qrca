@@ -30,6 +30,7 @@
   <name xml:lang="sv">Qrca</name>
   <name xml:lang="tr">Qrca</name>
   <name xml:lang="uk">Qrca</name>
+  <name xml:lang="uz">Qrca</name>
   <name xml:lang="zh-CN">Qrca</name>
   <name xml:lang="zh-TW">Qrca</name>
   <summary>Scan and create QR codes</summary>
@@ -47,6 +48,7 @@
   <summary xml:lang="sl">Skenira in kreira kode QR</summary>
   <summary xml:lang="tr">Karekod tarayın ve oluşturun</summary>
   <summary xml:lang="uk">Сканування і створення QR-кодів</summary>
+  <summary xml:lang="uz">QR kodlarni skanerlaş va yaratiş</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
   <url type="homepage">https://apps.kde.org/en/qrca</url>
@@ -71,6 +73,7 @@
     <p xml:lang="sl">Skenirajte QR kode s kamero na telefonih in prenosnikih ter ustvarite svoje za preprosto deljenje podatkov med napravami.</p>
     <p xml:lang="tr">Telefon veya dizüstünüzün kamerasıyla karekodları tarayın ve aygıtlar arasında kolay veri aktarımı için kendi kodlarınızı oluşturun.</p>
     <p xml:lang="uk">Скануйте QR-коди за допомогою вашої фотокамери на телефоні або ноутбуці і створюйте ваші власні коди для передавання даних між пристроями.</p>
+    <p xml:lang="uz">Telefon va noutbuklardagi kamerangiz bilan QR kodlarni skanerlang hamda qurilmalar örtasida maʼlumotlarni oson ulaşiş uçun öz QR kodlaringizni yarating.</p>
   </description>
   <launchable type="desktop-id">org.kde.qrca.desktop</launchable>
   <screenshots>
