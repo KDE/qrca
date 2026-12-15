@@ -3,7 +3,6 @@
 # This file is distributed under the same license as the qrca package.
 # Oscar Hauge Nielsen <ohauge@protonmail.com>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: qrca\n"
@@ -11,7 +10,7 @@ msgstr ""
 "POT-Creation-Date: 2026-12-06 01:13+0000\n"
 "PO-Revision-Date: 2026-12-13 20:58+0100\n"
 "Last-Translator: Oscar Hauge Nielsen <ohauge@protonmail.com>\n"
-"Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
+"Language-Team: Danish <kde-i18n-doc@kde.org>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
