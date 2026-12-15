@@ -1,0 +1,376 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: qrca\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-06 01:13+0000\n"
+"PO-Revision-Date: 2026-12-14 17:02+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/main.cpp:71
+#, kde-format
+msgid "Qrca"
+msgstr "Qrca"
+
+#: src/main.cpp:73
+#, kde-format
+msgid "A simple QR scanner"
+msgstr "Sodda QR skaner"
+
+#: src/main.cpp:75
+#, kde-format
+msgid "© 2016–2026 Qrca and Kaidan authors"
+msgstr "© 2016–2026 Qrca va Kaidan mualliflari"
+
+#: src/main.cpp:79
+#, kde-format
+msgid "Jonah Brüchert"
+msgstr "Jonah Brüchert"
+
+#: src/main.cpp:80
+#, kde-format
+msgid "Simon Schmeißer"
+msgstr "Simon Schmeißer"
+
+#: src/main.cpp:96
+#, kde-format
+msgid "Scan only for Wi-Fi network QR codes"
+msgstr "Faqat Wi-Fi tarmoği QR kodlarini skanerlaş"
+
+#: src/notificationmanager.cpp:19
+#, kde-format
+msgid "Shared url for image is <a href='%1'>%1</a>"
+msgstr "Rasm uçun ulaşılan manzil: <a href='%1'>%1</a>"
+
+#: src/qml/HistoryPage.qml:19
+#, kde-format
+msgctxt "@title:window"
+msgid "History"
+msgstr "Tarix"
+
+#: src/qml/HistoryPage.qml:23
+#, kde-format
+msgctxt "@action:intoolbar Clear history"
+msgid "Clear"
+msgstr "Tozalaş"
+
+#: src/qml/HistoryPage.qml:97
+#, kde-format
+msgctxt "@action:button Remove history entry"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: src/qml/HistoryPage.qml:117
+#, kde-format
+msgctxt "placeholder"
+msgid "History empty"
+msgstr "Tarix boş"
+
+#: src/qml/Main.qml:17
+#, kde-format
+msgid "QR Code Scanner"
+msgstr "QR kod skaneri"
+
+#: src/qml/Main.qml:62
+#, kde-format
+msgid "Scan"
+msgstr "Skanerlaş"
+
+#: src/qml/Main.qml:69
+#, kde-format
+msgid "Create"
+msgstr "Yaratiş"
+
+#: src/qml/Main.qml:75
+#, kde-format
+msgid "About"
+msgstr "Haqida"
+
+#: src/qml/QrCodeEncoderPage.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Create a QR Code"
+msgstr "QR kod yaratiş"
+
+#: src/qml/QrCodeEncoderPage.qml:23
+#, kde-format
+msgid "Image files (*.png *.jpg)"
+msgstr "Rasm fayllari (*.png *.jpg)"
+
+#: src/qml/QrCodeEncoderPage.qml:23
+#, kde-format
+msgid "All files (*)"
+msgstr "Barça fayllar (*)"
+
+#: src/qml/QrCodeEncoderPage.qml:29
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: src/qml/QrCodeEncoderPage.qml:37
+#, kde-format
+msgid "QR code saved to %1"
+msgstr "QR kod %1 manziliga saqlandi"
+
+#: src/qml/QrCodeEncoderPage.qml:37 src/qml/QrCodeEncoderPage.qml:51
+#, kde-format
+msgid "QR code could not be saved."
+msgstr "QR kodni saqlab bölmadi."
+
+#: src/qml/QrCodeEncoderPage.qml:42
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Save As…"
+msgstr "Boşqa nom bilan saqlaş…"
+
+#: src/qml/QrCodeEncoderPage.qml:63
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: src/qml/QrCodeEncoderPage.qml:89
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter text…"
+msgstr "Matn kiriting…"
+
+#: src/qml/QrCodeScannerPage.qml:72
+#, kde-format
+msgctxt "@info"
+msgid "No QR code found in the image."
+msgstr "Rasmda QR kod topilmadi."
+
+#: src/qml/QrCodeScannerPage.qml:85
+#, kde-format
+msgid "Scan a Wi-Fi Code"
+msgstr "Wi-Fi kodini skanerlaş"
+
+#: src/qml/QrCodeScannerPage.qml:85
+#, kde-format
+msgid "Scan a QR Code"
+msgstr "QR kodni skanerlaş"
+
+#: src/qml/QrCodeScannerPage.qml:89
+#, kde-format
+msgctxt "@action:button Toggle flashlight"
+msgid "Light"
+msgstr "Çiroq"
+
+#: src/qml/QrCodeScannerPage.qml:96 src/qml/QrCodeScannerPage.qml:150
+#, kde-format
+msgid "Select Camera"
+msgstr "Kamerani tanlaş"
+
+#: src/qml/QrCodeScannerPage.qml:102
+#, kde-format
+msgctxt "@action:button"
+msgid "Paste Image"
+msgstr "Rasmni qöyiş"
+
+#: src/qml/QrCodeScannerPage.qml:108
+#, kde-format
+msgid "Open Image"
+msgstr "Rasmni oçiş"
+
+#: src/qml/QrCodeScannerPage.qml:116
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "View History"
+msgstr "Tarixni köriş"
+
+#: src/qml/QrCodeScannerPage.qml:240
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose an Image File"
+msgstr "Rasm faylini tanlaş"
+
+#: src/qml/QrCodeScannerPage.qml:241
+#, kde-format
+msgctxt "Name filter for Image files"
+msgid "Image files (*.jpeg *.jpg *.jxl *.png)"
+msgstr "Rasm fayllari (*.jpeg *.jpg *.jxl *.png)"
+
+#: src/qml/QrCodeScannerPage.qml:256
+#, kde-format
+msgid "No QR code found in the image."
+msgstr "Rasmda QR kod topilmadi."
+
+#: src/qml/ResultSheet.qml:31
+#, kde-format
+msgctxt "Barcode scanned"
+msgid "Text found"
+msgstr "Matn topildi"
+
+#: src/qml/ResultSheet.qml:33
+#, kde-format
+msgctxt "Barcode scanned"
+msgid "URL found"
+msgstr "Manzil (URL) topildi"
+
+#: src/qml/ResultSheet.qml:35
+#, kde-format
+msgctxt "Barcode scanned"
+msgid "Contact found"
+msgstr "Kontakt topildi"
+
+#: src/qml/ResultSheet.qml:37
+#, kde-format
+msgctxt "Barcode scanned"
+msgid "OTP URI found"
+msgstr "OTP URI topildi"
+
+#: src/qml/ResultSheet.qml:39
+#, kde-format
+msgctxt "Barcode scanned"
+msgid "Binary data found"
+msgstr "Ikkilik maʼlumotlar topildi"
+
+#: src/qml/ResultSheet.qml:41
+#, kde-format
+msgctxt "Barcode scanned"
+msgid "Health certificate found"
+msgstr "Tibbiy sertifikat topildi"
+
+#: src/qml/ResultSheet.qml:43
+#, kde-format
+msgctxt "Barcode scanned, train/flight ticket found"
+msgid "Transport ticket found"
+msgstr "Transport çiptasi topildi"
+
+#: src/qml/ResultSheet.qml:45
+#, kde-format
+msgctxt "Barcode scanned"
+msgid "ISBN found"
+msgstr "ISBN topildi"
+
+#: src/qml/ResultSheet.qml:47
+#, kde-format
+msgctxt "Barcode scanned, EAN found"
+msgid "International Article Number found"
+msgstr "Xalqaro tovar raqami (EAN) topildi"
+
+#: src/qml/ResultSheet.qml:49
+#, kde-format
+msgctxt "Barcode scanned"
+msgid "Wi-Fi settings found"
+msgstr "Wi-Fi sozlamalari topildi"
+
+#: src/qml/ResultSheet.qml:76
+#, kde-format
+msgid "<binary data>"
+msgstr "<ikkilik maʼlumotlar>"
+
+#: src/qml/ResultSheet.qml:145
+#, kde-format
+msgctxt "Connecting to Wi-Fi"
+msgid "Connecting…"
+msgstr "Ulanmoqda…"
+
+#: src/qml/ResultSheet.qml:153
+#, kde-format
+msgctxt "@action:button"
+msgid "Open"
+msgstr "Oçiş"
+
+#: src/qml/ResultSheet.qml:155
+#, kde-format
+msgctxt "@action:button"
+msgid "Save Contact"
+msgstr "Kontaktni saqlaş"
+
+#: src/qml/ResultSheet.qml:157
+#, kde-format
+msgctxt "@action:button"
+msgid "Open OTP client"
+msgstr "OTP mijozini oçiş"
+
+#: src/qml/ResultSheet.qml:159
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Food Facts"
+msgstr "Open Food Facts’da oçiş"
+
+#: src/qml/ResultSheet.qml:161
+#, kde-format
+msgctxt "@action:button"
+msgid "Wikipedia Book Sources"
+msgstr "Vikipediya kitob manbalari"
+
+#: src/qml/ResultSheet.qml:163
+#, kde-format
+msgctxt "@action:button"
+msgid "Open KDE Itinerary"
+msgstr "KDE Itinerary’da oçiş"
+
+#: src/qml/ResultSheet.qml:165
+#, kde-format
+msgctxt "@action:button"
+msgid "Open in Vakzination"
+msgstr "Vakzination’da oçiş"
+
+#: src/qml/ResultSheet.qml:167
+#, kde-format
+msgctxt "@action:button"
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: src/qml/ResultSheet.qml:236
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: src/qml/ResultSheet.qml:245
+#, kde-format
+msgctxt "@action:button"
+msgid "Share…"
+msgstr "Ulaşiş…"
+
+#: src/qml/ShareSheet.qml:12
+#, kde-format
+msgctxt "@title:window"
+msgid "Share"
+msgstr "Ulaşiş"
+
+#: src/qml/ShareSheet.qml:25
+#, kde-format
+msgid "Scanned using Qrca"
+msgstr "Qrca yordamida skanerlangan"
+
+#: src/Qrca.cpp:125
+#, kde-format
+msgid "QR code for %1"
+msgstr "%1 uçun QR kod"
+
+#: src/Qrca.cpp:280
+#, kde-format
+msgid "Failed to find wifi device"
+msgstr "Wi-Fi qurilmasini topib bölmadi"
+
+#: src/QrCodeContent.cpp:203
+#, kde-format
+msgctxt "Barcode content when it's not representable as plain text"
+msgid "<binary data>"
+msgstr "<ikkilik maʼlumotlar>"

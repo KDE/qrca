@@ -1,22 +1,21 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the qrca package.
-# Oscar Hauge Nielsen <ohauge@protonmail.com>, 2026.
+# SPDX-FileCopyrightText: 2026 Oscar Hauge Nielsen <ohauge@protonmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:13+0000\n"
-"PO-Revision-Date: 2026-12-13 20:58+0100\n"
+"PO-Revision-Date: 2026-12-14 17:10+0100\n"
 "Last-Translator: Oscar Hauge Nielsen <ohauge@protonmail.com>\n"
-"Language-Team: Danish <kde-i18n-doc@kde.org>\n"
+"Language-Team: da\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -39,10 +38,9 @@ msgid "A simple QR scanner"
 msgstr "En simpel QR-kode scanner"
 
 #: src/main.cpp:75
-#, fuzzy, kde-format
-#| msgid "Copyright 2016-2026 Qrca and Kaidan authors"
+#, kde-format
 msgid "© 2016–2026 Qrca and Kaidan authors"
-msgstr "Copyright 2016-2026: forfatterne af Qrca og Kaidan"
+msgstr "© 2016-2026: forfatterne af Qrca og Kaidan"
 
 #: src/main.cpp:79
 #, kde-format
@@ -55,8 +53,7 @@ msgid "Simon Schmeißer"
 msgstr "Simon Schmeißer"
 
 #: src/main.cpp:96
-#, fuzzy, kde-format
-#| msgid "Scan only for Wifi network QR-Codes"
+#, kde-format
 msgid "Scan only for Wi-Fi network QR codes"
 msgstr "Scan kun efter QR-koder til Wi-Fi"
 
@@ -69,19 +66,19 @@ msgstr "Delt url til billede er <a href='%1'>%1</a>"
 #, kde-format
 msgctxt "@title:window"
 msgid "History"
-msgstr ""
+msgstr "Historik"
 
 #: src/qml/HistoryPage.qml:23
 #, kde-format
 msgctxt "@action:intoolbar Clear history"
 msgid "Clear"
-msgstr ""
+msgstr "Ryd"
 
 #: src/qml/HistoryPage.qml:97
 #, kde-format
 msgctxt "@action:button Remove history entry"
 msgid "Remove"
-msgstr ""
+msgstr "Slet"
 
 #: src/qml/HistoryPage.qml:117
 #, kde-format
@@ -160,8 +157,7 @@ msgid "Enter text…"
 msgstr "Indsæt tekst..."
 
 #: src/qml/QrCodeScannerPage.qml:72
-#, fuzzy, kde-format
-#| msgid "No QR code found in the image."
+#, kde-format
 msgctxt "@info"
 msgid "No QR code found in the image."
 msgstr "Ingen QR-kode fundet i dette billede."
@@ -177,8 +173,7 @@ msgid "Scan a QR Code"
 msgstr "Scan en QR-kode"
 
 #: src/qml/QrCodeScannerPage.qml:89
-#, fuzzy, kde-format
-#| msgid "Light"
+#, kde-format
 msgctxt "@action:button Toggle flashlight"
 msgid "Light"
 msgstr "Lys"
@@ -189,11 +184,10 @@ msgid "Select Camera"
 msgstr "Vælg kamera"
 
 #: src/qml/QrCodeScannerPage.qml:102
-#, fuzzy, kde-format
-#| msgid "Open Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Paste Image"
-msgstr "Åbn billede"
+msgstr "Indsæt billede"
 
 #: src/qml/QrCodeScannerPage.qml:108
 #, kde-format
@@ -224,71 +218,61 @@ msgid "No QR code found in the image."
 msgstr "Ingen QR-kode fundet i dette billede."
 
 #: src/qml/ResultSheet.qml:31
-#, fuzzy, kde-format
-#| msgid "Text found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Text found"
 msgstr "Tekst fundet"
 
 #: src/qml/ResultSheet.qml:33
-#, fuzzy, kde-format
-#| msgid "URL found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "URL found"
 msgstr "URL fundet"
 
 #: src/qml/ResultSheet.qml:35
-#, fuzzy, kde-format
-#| msgid "Contact found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Contact found"
 msgstr "Kontakt fundet"
 
 #: src/qml/ResultSheet.qml:37
-#, fuzzy, kde-format
-#| msgid "OTP URI found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "OTP URI found"
 msgstr "OTP URI fundet"
 
 #: src/qml/ResultSheet.qml:39
-#, fuzzy, kde-format
-#| msgid "Binary data found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Binary data found"
 msgstr "Binære data fundet"
 
 #: src/qml/ResultSheet.qml:41
-#, fuzzy, kde-format
-#| msgid "Health certificate found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Health certificate found"
 msgstr "Sundhedsattest fundet"
 
 #: src/qml/ResultSheet.qml:43
-#, fuzzy, kde-format
-#| msgid "Transport ticket found"
+#, kde-format
 msgctxt "Barcode scanned, train/flight ticket found"
 msgid "Transport ticket found"
 msgstr "Transportbillet fundet"
 
 #: src/qml/ResultSheet.qml:45
-#, fuzzy, kde-format
-#| msgid "ISBN found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "ISBN found"
 msgstr "ISBN fundet"
 
 #: src/qml/ResultSheet.qml:47
-#, fuzzy, kde-format
-#| msgid "International Article Number found"
+#, kde-format
 msgctxt "Barcode scanned, EAN found"
 msgid "International Article Number found"
 msgstr "Internationalt artikelnummer fundet"
 
 #: src/qml/ResultSheet.qml:49
-#, fuzzy, kde-format
-#| msgid "Wi-Fi settings found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Wi-Fi settings found"
 msgstr "WI-FI indstillinger fundet"
@@ -305,57 +289,49 @@ msgid "Connecting…"
 msgstr "Tilslutter..."
 
 #: src/qml/ResultSheet.qml:153
-#, fuzzy, kde-format
-#| msgid "Open"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open"
 msgstr "Åbn"
 
 #: src/qml/ResultSheet.qml:155
-#, fuzzy, kde-format
-#| msgid "Save Contact"
+#, kde-format
 msgctxt "@action:button"
 msgid "Save Contact"
 msgstr "Gem kontakt"
 
 #: src/qml/ResultSheet.qml:157
-#, fuzzy, kde-format
-#| msgid "Open OTP client"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open OTP client"
 msgstr "Åbn OTP-klient"
 
 #: src/qml/ResultSheet.qml:159
-#, fuzzy, kde-format
-#| msgid "Open Food Facts"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open Food Facts"
 msgstr "Åbn madfakta"
 
 #: src/qml/ResultSheet.qml:161
-#, fuzzy, kde-format
-#| msgid "Wikipedia Book Sources"
+#, kde-format
 msgctxt "@action:button"
 msgid "Wikipedia Book Sources"
 msgstr "Wikipedia bogkilder"
 
 #: src/qml/ResultSheet.qml:163
-#, fuzzy, kde-format
-#| msgid "Open KDE Itinerary"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open KDE Itinerary"
 msgstr "Åbn KDE Itinerary"
 
 #: src/qml/ResultSheet.qml:165
-#, fuzzy, kde-format
-#| msgid "Open in Vakzination"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open in Vakzination"
 msgstr "Åbn i Vakzination"
 
 #: src/qml/ResultSheet.qml:167
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Tilslut"
@@ -394,8 +370,7 @@ msgid "Failed to find wifi device"
 msgstr "Kunne ikke finde WI-FI-enhed"
 
 #: src/QrCodeContent.cpp:203
-#, fuzzy, kde-format
-#| msgid "<binary data>"
+#, kde-format
 msgctxt "Barcode content when it's not representable as plain text"
 msgid "<binary data>"
 msgstr "<binary data>"
