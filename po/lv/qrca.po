@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the qrca package.
 #
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: qrca\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:13+0000\n"
-"PO-Revision-Date: 2026-01-19 16:24+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -39,10 +40,9 @@ msgid "A simple QR scanner"
 msgstr "Vienkāršs QR skeneris"
 
 #: src/main.cpp:75
-#, fuzzy, kde-format
-#| msgid "Copyright 2016-2019 Qrca and Kaidan authors"
+#, kde-format
 msgid "© 2016–2026 Qrca and Kaidan authors"
-msgstr "Autortiesības 2016—2019 „Qrca“ un „Kaidan“ autori"
+msgstr "© 2016–2026 „Qrca“ un „Kaidan“ autori"
 
 #: src/main.cpp:79
 #, kde-format
@@ -55,39 +55,38 @@ msgid "Simon Schmeißer"
 msgstr "Simon Schmeißer"
 
 #: src/main.cpp:96
-#, fuzzy, kde-format
-#| msgid "Scan only for Wifi network QR-Codes"
+#, kde-format
 msgid "Scan only for Wi-Fi network QR codes"
-msgstr "Skenēt tikai „Wi-Fi“ tīklu kvadrātkodus"
+msgstr "Skenēt tikai Wi-Fi tīklu kvadrātkodus"
 
 #: src/notificationmanager.cpp:19
 #, kde-format
 msgid "Shared url for image is <a href='%1'>%1</a>"
-msgstr "Kopīgotā URL adrese attēlam ir <a href='%1'>%1</a>"
+msgstr "Kopīgotais attēla URL ir <a href='%1'>%1</a>"
 
 #: src/qml/HistoryPage.qml:19
 #, kde-format
 msgctxt "@title:window"
 msgid "History"
-msgstr ""
+msgstr "Vēsture"
 
 #: src/qml/HistoryPage.qml:23
 #, kde-format
 msgctxt "@action:intoolbar Clear history"
 msgid "Clear"
-msgstr ""
+msgstr "Notīrīt"
 
 #: src/qml/HistoryPage.qml:97
 #, kde-format
 msgctxt "@action:button Remove history entry"
 msgid "Remove"
-msgstr ""
+msgstr "Noņemt"
 
 #: src/qml/HistoryPage.qml:117
 #, kde-format
 msgctxt "placeholder"
 msgid "History empty"
-msgstr ""
+msgstr "Vēsture ir tukša"
 
 #: src/qml/Main.qml:17
 #, kde-format
@@ -134,7 +133,7 @@ msgstr "Saglabāt"
 #: src/qml/QrCodeEncoderPage.qml:37
 #, kde-format
 msgid "QR code saved to %1"
-msgstr ""
+msgstr "Kvadrātkods saglabāts %1"
 
 #: src/qml/QrCodeEncoderPage.qml:37 src/qml/QrCodeEncoderPage.qml:51
 #, kde-format
@@ -145,7 +144,7 @@ msgstr "Kvadrātkodu neizdevās saglabāt."
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Save As…"
-msgstr ""
+msgstr "Saglabāt kā…"
 
 #: src/qml/QrCodeEncoderPage.qml:63
 #, kde-format
@@ -157,19 +156,18 @@ msgstr "Kopēt"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter text…"
-msgstr "Rakstiet tekstu…"
+msgstr "Ievadiet tekstu…"
 
 #: src/qml/QrCodeScannerPage.qml:72
-#, fuzzy, kde-format
-#| msgid "No QR code found in the image."
+#, kde-format
 msgctxt "@info"
 msgid "No QR code found in the image."
-msgstr "Kvadrātkods attēlā nav atrasts."
+msgstr "Attēlā nav atrasts kvadrātkods."
 
 #: src/qml/QrCodeScannerPage.qml:85
 #, kde-format
 msgid "Scan a Wi-Fi Code"
-msgstr "Skenēt „Wi-Fi“ kodu"
+msgstr "Skenēt Wi-Fi kodu"
 
 #: src/qml/QrCodeScannerPage.qml:85
 #, kde-format
@@ -177,8 +175,7 @@ msgid "Scan a QR Code"
 msgstr "Skenēt kvadrātkodu"
 
 #: src/qml/QrCodeScannerPage.qml:89
-#, fuzzy, kde-format
-#| msgid "Light"
+#, kde-format
 msgctxt "@action:button Toggle flashlight"
 msgid "Light"
 msgstr "Gaisma"
@@ -186,14 +183,13 @@ msgstr "Gaisma"
 #: src/qml/QrCodeScannerPage.qml:96 src/qml/QrCodeScannerPage.qml:150
 #, kde-format
 msgid "Select Camera"
-msgstr "Atlasiet kameru"
+msgstr "Atlasīt kameru"
 
 #: src/qml/QrCodeScannerPage.qml:102
-#, fuzzy, kde-format
-#| msgid "Open Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Paste Image"
-msgstr "Atvērt attēlu"
+msgstr "Ielīmēt attēlu"
 
 #: src/qml/QrCodeScannerPage.qml:108
 #, kde-format
@@ -204,7 +200,7 @@ msgstr "Atvērt attēlu"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "View History"
-msgstr ""
+msgstr "Skatīt vēsturi"
 
 #: src/qml/QrCodeScannerPage.qml:240
 #, kde-format
@@ -221,81 +217,70 @@ msgstr "Attēlu datnes (*.jpeg *.jpg *.jxl *.png)"
 #: src/qml/QrCodeScannerPage.qml:256
 #, kde-format
 msgid "No QR code found in the image."
-msgstr "Kvadrātkods attēlā nav atrasts."
+msgstr "Attēlā nav atrasts kvadrātkods."
 
 #: src/qml/ResultSheet.qml:31
-#, fuzzy, kde-format
-#| msgid "Text found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Text found"
 msgstr "Atrasts teksts"
 
 #: src/qml/ResultSheet.qml:33
-#, fuzzy, kde-format
-#| msgid "URL found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "URL found"
-msgstr "Atrasta URL"
+msgstr "Atrasts URL"
 
 #: src/qml/ResultSheet.qml:35
-#, fuzzy, kde-format
-#| msgid "Contact found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Contact found"
 msgstr "Atrasts kontakts"
 
 #: src/qml/ResultSheet.qml:37
-#, fuzzy, kde-format
-#| msgid "OTP URI found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "OTP URI found"
-msgstr "Atrasta OTP URI"
+msgstr "Atrasts OTP URI"
 
 #: src/qml/ResultSheet.qml:39
-#, fuzzy, kde-format
-#| msgid "Binary data found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Binary data found"
 msgstr "Atrasti binārie dati"
 
 #: src/qml/ResultSheet.qml:41
-#, fuzzy, kde-format
-#| msgid "Health certificate found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Health certificate found"
 msgstr "Atrasts veselības sertifikāts"
 
 #: src/qml/ResultSheet.qml:43
-#, fuzzy, kde-format
-#| msgid "Transport ticket found"
+#, kde-format
 msgctxt "Barcode scanned, train/flight ticket found"
 msgid "Transport ticket found"
 msgstr "Atrasta transporta biļete"
 
 #: src/qml/ResultSheet.qml:45
-#, fuzzy, kde-format
-#| msgid "ISBN found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "ISBN found"
 msgstr "Atrasts ISBN"
 
 #: src/qml/ResultSheet.qml:47
-#, fuzzy, kde-format
-#| msgid "International Article Number found"
+#, kde-format
 msgctxt "Barcode scanned, EAN found"
 msgid "International Article Number found"
-msgstr "Atrasts Starptautiskais rakstu numurs"
+msgstr "Atrasts starptautiskais preces numurs"
 
 #: src/qml/ResultSheet.qml:49
-#, fuzzy, kde-format
-#| msgid "Wi-Fi settings found"
+#, kde-format
 msgctxt "Barcode scanned"
 msgid "Wi-Fi settings found"
-msgstr "Atrasti „Wi-Fi“ iestatījumi"
+msgstr "Atrasti Wi-Fi iestatījumi"
 
 #: src/qml/ResultSheet.qml:76
-#, fuzzy, kde-format
-#| msgid "<binary data>"
+#, kde-format
 msgid "<binary data>"
 msgstr "<binārie dati>"
 
@@ -306,79 +291,67 @@ msgid "Connecting…"
 msgstr "Savienojas…"
 
 #: src/qml/ResultSheet.qml:153
-#, fuzzy, kde-format
-#| msgid "Open"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open"
 msgstr "Atvērt"
 
 #: src/qml/ResultSheet.qml:155
-#, fuzzy, kde-format
-#| msgid "Save Contact"
+#, kde-format
 msgctxt "@action:button"
 msgid "Save Contact"
 msgstr "Saglabāt kontaktu"
 
 #: src/qml/ResultSheet.qml:157
-#, fuzzy, kde-format
-#| msgid "Open OTP client"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open OTP client"
 msgstr "Atvērt OTP klientu"
 
 #: src/qml/ResultSheet.qml:159
-#, fuzzy, kde-format
-#| msgid "Open Food Facts"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open Food Facts"
-msgstr "Atvērt pārtikas faktus"
+msgstr "Open Food Facts"
 
 #: src/qml/ResultSheet.qml:161
-#, fuzzy, kde-format
-#| msgid "Wikipedia Book Sources"
+#, kde-format
 msgctxt "@action:button"
 msgid "Wikipedia Book Sources"
 msgstr "Vikipēdijas grāmatu avoti"
 
 #: src/qml/ResultSheet.qml:163
-#, fuzzy, kde-format
-#| msgid "Open KDE Itinerary"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open KDE Itinerary"
 msgstr "Atvērt KDE „Itinerary“"
 
 #: src/qml/ResultSheet.qml:165
-#, fuzzy, kde-format
-#| msgid "Open in Vakzination"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open in Vakzination"
-msgstr "Atvērt ar „Vakzination“"
+msgstr "Atvērt „Vakzination“"
 
 #: src/qml/ResultSheet.qml:167
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Savienoties"
 
 #: src/qml/ResultSheet.qml:236
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Copy"
+#, kde-format
 msgctxt "@action:button"
 msgid "Copy"
 msgstr "Kopēt"
 
 #: src/qml/ResultSheet.qml:245
-#, fuzzy, kde-format
-#| msgid "Share"
+#, kde-format
 msgctxt "@action:button"
 msgid "Share…"
-msgstr "Kopīgot"
+msgstr "Kopīgot…"
 
 #: src/qml/ShareSheet.qml:12
-#, fuzzy, kde-format
-#| msgid "Share"
+#, kde-format
 msgctxt "@title:window"
 msgid "Share"
 msgstr "Kopīgot"
@@ -386,21 +359,20 @@ msgstr "Kopīgot"
 #: src/qml/ShareSheet.qml:25
 #, kde-format
 msgid "Scanned using Qrca"
-msgstr ""
+msgstr "Skenēts ar „Qrca“"
 
 #: src/Qrca.cpp:125
 #, kde-format
 msgid "QR code for %1"
-msgstr ""
+msgstr "Kvadrātkods %1"
 
 #: src/Qrca.cpp:280
 #, kde-format
 msgid "Failed to find wifi device"
-msgstr "Neizdevās atrast „Wi-Fi“ ierīci"
+msgstr "Neizdevās atrast Wi-Fi ierīci"
 
 #: src/QrCodeContent.cpp:203
-#, fuzzy, kde-format
-#| msgid "<binary data>"
+#, kde-format
 msgctxt "Barcode content when it's not representable as plain text"
 msgid "<binary data>"
 msgstr "<binārie dati>"
