@@ -8,6 +8,7 @@
   <name xml:lang="cs">Qrca</name>
   <name xml:lang="da">Qrca</name>
   <name xml:lang="de">Qrca</name>
+  <name xml:lang="el">Qrca</name>
   <name xml:lang="es">Qrca</name>
   <name xml:lang="eu">Qrca</name>
   <name xml:lang="fi">Qrca</name>
@@ -37,6 +38,7 @@
   <summary xml:lang="ar">مسح وإنشاء رموز الاستجابة السريعة</summary>
   <summary xml:lang="ca">Escaneja i crea codis QR</summary>
   <summary xml:lang="cs">Skenujte a vytvářejte QR kódy</summary>
+  <summary xml:lang="el">Σάρωση και δημιουργία κωδικών QR</summary>
   <summary xml:lang="es">Escanear y crear códigos QR</summary>
   <summary xml:lang="he">סריקה ויצירה של קודים מסוג QR</summary>
   <summary xml:lang="it">Scansiona e crea codici QR</summary>
@@ -65,6 +67,7 @@
     <p xml:lang="ar">يمسح رموز الاستجابة السريعة QR باستخدام الكاميرا الموجودة على الهواتف وأجهزة الحاسوب المحمولة، وينشئ رموزك الخاصة لمشاركة البيانات بسهولة بين الأجهزة.</p>
     <p xml:lang="ca">Escanegeu els codis QR amb la càmera del telèfon o portàtil, i creeu els vostres per a compartir dades amb facilitat entre diferents dispositius.</p>
     <p xml:lang="cs">Naskenujte QR kódy fotoaparátem na telefonech a noteboocích a vytvořte si vlastní pro snadné sdílení dat mezi zařízeními.</p>
+    <p xml:lang="el">Σαρώστε κωδικούς QR με την κάμερα του κινητού ή του φορητού υπολογιστή σας και δημιουργήστε δικούς σας για εύκολη ανταλλαγή δεδομένων μεταξύ συσκευών.</p>
     <p xml:lang="es">Escanear códigos QR con la cámara de los teléfonos móviles y de los portátiles, y crear un código QR propio para compartir datos de forma sencilla entre dispositivos.</p>
     <p xml:lang="he">מאפשר סריקת קודים מסוג QR עם המצלמה בטלפונים או מחשבים ניידים וליצור קודים משלך לשיתוף פשוט של נתונים בין מכשירים.</p>
     <p xml:lang="it">Scansiona codici QR con la fotocamera del telefono o del computer portatile, poi ne crea una copia per una condivisione semplice fra i dispositivi.</p>
