@@ -39,6 +39,7 @@
   <summary xml:lang="ca-valencia">Escaneja i crea codis QR</summary>
   <summary xml:lang="cs">Skenujte a vytvářejte QR kódy</summary>
   <summary xml:lang="de">Scannen und Erstellen von QR-Codes</summary>
+  <summary xml:lang="el">Σάρωση και δημιουργία κωδικών QR</summary>
   <summary xml:lang="en-GB">Scan and create QR-Codes</summary>
   <summary xml:lang="eo">Skani kaj krei QR-kodojn</summary>
   <summary xml:lang="es">Escanear y crear códigos QR</summary>
@@ -91,6 +92,7 @@
     <p xml:lang="ca-valencia">Escanegeu els codis QR amb la càmera del telèfon o portàtil, i creeu els vostres per a compartir dades amb facilitat entre diferents dispositius.</p>
     <p xml:lang="cs">Naskenujte QR kódy fotoaparátem na telefonech a noteboocích a vytvořte si vlastní pro snadné sdílení dat mezi zařízeními.</p>
     <p xml:lang="de">Scannen Sie QR-Codes mit Ihrer Kamera auf Telefonen und Laptops. Erstellen Sie Ihre eigenen QR-Codes, um Daten einfach zwischen Geräten zu teilen.</p>
+    <p xml:lang="el">Σαρώστε κωδικούς QR με την κάμερα του κινητού ή του φορητού υπολογιστή σας και δημιουργήστε δικούς σας για εύκολη ανταλλαγή δεδομένων μεταξύ συσκευών.</p>
     <p xml:lang="en-GB">Scan QR-Codes with your camera on phones and laptops, and create your own for easily sharing data between devices.</p>
     <p xml:lang="eo">Skanu QR-kodojn per via fotilo en telefonoj kaj tekkomputiloj, kaj kreu vian propran por facile kunhavigi datumojn inter aparatoj.</p>
     <p xml:lang="es">Escanear códigos QR con la cámara de los teléfonos móviles y de los portátiles, y crear un código QR propio para compartir datos de forma sencilla entre dispositivos.</p>
