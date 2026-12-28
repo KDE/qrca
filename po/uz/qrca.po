@@ -59,7 +59,7 @@ msgstr "Faqat Wi-Fi tarmoği QR kodlarini skanerlaş"
 #: src/notificationmanager.cpp:19
 #, kde-format
 msgid "Shared url for image is <a href='%1'>%1</a>"
-msgstr "Rasm uçun ulaşılan manzil: <a href='%1'>%1</a>"
+msgstr "Rasm uçun ulaşilan manzil: <a href='%1'>%1</a>"
 
 #: src/qml/HistoryPage.qml:19
 #, kde-format
