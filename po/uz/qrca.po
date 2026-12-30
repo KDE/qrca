@@ -309,7 +309,7 @@ msgstr "OTP mijozini oçiş"
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Food Facts"
-msgstr "Open Food Facts’da oçiş"
+msgstr "Open Food Factsda oçiş"
 
 #: src/qml/ResultSheet.qml:161
 #, kde-format
@@ -321,13 +321,13 @@ msgstr "Vikipediya kitob manbalari"
 #, kde-format
 msgctxt "@action:button"
 msgid "Open KDE Itinerary"
-msgstr "KDE Itinerary’da oçiş"
+msgstr "KDE Itineraryda oçiş"
 
 #: src/qml/ResultSheet.qml:165
 #, kde-format
 msgctxt "@action:button"
 msgid "Open in Vakzination"
-msgstr "Vakzination’da oçiş"
+msgstr "Vakzinationda oçiş"
 
 #: src/qml/ResultSheet.qml:167
 #, kde-format
